@@ -7,7 +7,7 @@ services:
     volumes:
       - ./otel-collector-config.yaml:/etc/otel-collector-config.yaml
     ports:
-      - 55678:55678
+      - 4317:4317
 
   clickhouse:
     image: clickhouse/clickhouse-server:26.5
